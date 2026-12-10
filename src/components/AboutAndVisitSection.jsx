@@ -15,7 +15,7 @@ export default function AboutAndVisitSection({ lang, copy }) {
           {/* Boutique Interior Image Card matching mockup */}
           <div className="sm:col-span-6 relative rounded-[26px] overflow-hidden shadow-boutique border border-gold/30 h-64 sm:h-72 group">
             <img
-              src="/images/boutique-interior.jpg"
+              src={`${import.meta.env.BASE_URL}images/boutique-interior.jpg`}
               alt="Shaurya Designer Studio Visnagar Interior"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />

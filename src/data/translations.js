@@ -1,3 +1,5 @@
+const asset = (path) => `${import.meta.env.BASE_URL}${path}`;
+
 export const LANGUAGES = [
   { code: 'gu', label: 'ગુજરાતી', short: 'ગુજ' },
   { code: 'hi', label: 'हिन्दी', short: 'हिन्दी' },
@@ -8,7 +10,7 @@ export const OUTFITS_3D = [
   {
     id: 'royal-maroon-bridal',
     step: '01',
-    image: '/images/outfits/hero-maroon-bridal.jpg',
+    image: asset('images/outfits/hero-maroon-bridal.jpg'),
     accent: '#5E1328',
     ringColor: '#D6AA76',
     title: {
@@ -35,7 +37,7 @@ export const OUTFITS_3D = [
   {
     id: 'ivory-zardozi-gown',
     step: '02',
-    image: '/images/outfits/hero-ivory-gown.jpg',
+    image: asset('images/outfits/hero-ivory-gown.jpg'),
     accent: '#8B5E4B',
     ringColor: '#E8CFAF',
     title: {
@@ -62,7 +64,7 @@ export const OUTFITS_3D = [
   {
     id: 'emerald-couture-anarkali',
     step: '03',
-    image: '/images/outfits/hero-emerald-couture.jpg',
+    image: asset('images/outfits/hero-emerald-couture.jpg'),
     accent: '#15543D',
     ringColor: '#D4B07A',
     title: {
@@ -89,7 +91,7 @@ export const OUTFITS_3D = [
   {
     id: 'patola-crimson-festive',
     step: '04',
-    image: '/images/outfits/hero-patola-festive.jpg',
+    image: asset('images/outfits/hero-patola-festive.jpg'),
     accent: '#8E1D34',
     ringColor: '#DFB67E',
     title: {
@@ -119,7 +121,7 @@ export const SERVICES_DATA = [
   {
     id: 'blouse-stitching',
     icon: 'blouse',
-    image: '/images/service-blouse.jpg',
+    image: asset('images/service-blouse.jpg'),
     title: {
       gu: 'બ્લાઉઝ સ્ટિચિંગ',
       hi: 'ब्लाउज स्टिचिंग',
@@ -139,7 +141,7 @@ export const SERVICES_DATA = [
   {
     id: 'dress-kurti',
     icon: 'dress',
-    image: '/images/service-kurti.jpg',
+    image: asset('images/service-kurti.jpg'),
     title: {
       gu: 'ડ્રેસ & કુર્તી સ્ટિચિંગ',
       hi: 'ड्रेस और कुर्ती स्टिचिंग',
@@ -159,7 +161,7 @@ export const SERVICES_DATA = [
   {
     id: 'alteration',
     icon: 'scissors',
-    image: '/images/service-alteration.jpg',
+    image: asset('images/service-alteration.jpg'),
     title: {
       gu: 'અલ્ટરેશન',
       hi: 'अल्टरेशन',
@@ -179,7 +181,7 @@ export const SERVICES_DATA = [
   {
     id: 'occasion-wear',
     icon: 'gown',
-    image: '/images/service-occasion.jpg',
+    image: asset('images/service-occasion.jpg'),
     title: {
       gu: 'ઓકેઝન વેર',
       hi: 'ओकेज़न वेयर',
@@ -203,7 +205,7 @@ export const CREATIONS_GALLERY = [
     id: 'studio-crimson-emerald-blouse',
     category: 'blouses',
     isRealStudioPhoto: true,
-    image: '/images/garments/blouse-crimson-emerald-zari.jpg',
+    image: asset('images/garments/blouse-crimson-emerald-zari.jpg'),
     title: {
       gu: 'ક્રિમસન & એમરાલ્ડ ઝરી બ્લાઉઝ',
       hi: 'क्रिमसन और एमराल्ड जरी ब्लाउज',
@@ -220,7 +222,7 @@ export const CREATIONS_GALLERY = [
     id: 'studio-corset-dori-back',
     category: 'blouses',
     isRealStudioPhoto: true,
-    image: '/images/garments/blouse-corset-dori-back.png',
+    image: asset('images/garments/blouse-corset-dori-back.png'),
     title: {
       gu: 'ક્રિસ-ક્રોસ કોર્સેટ ડોરી બેક બ્લાઉઝ',
       hi: 'क्रिस-क्रॉस कॉर्सेट डोरी बैक ब्लाउज',
@@ -237,7 +239,7 @@ export const CREATIONS_GALLERY = [
     id: 'studio-cream-terracotta-blouse',
     category: 'blouses',
     isRealStudioPhoto: true,
-    image: '/images/garments/blouse-cream-terracotta.png',
+    image: asset('images/garments/blouse-cream-terracotta.png'),
     title: {
       gu: 'ટેરાકોટા & આઈવરી એમ્બ્રોઇડરી બ્લાઉઝ',
       hi: 'टेराकोटा और आइवरी एम्ब्रॉयडरी ब्लाउज',
@@ -254,7 +256,7 @@ export const CREATIONS_GALLERY = [
     id: 'studio-patola-peplum-set',
     category: 'ethnic',
     isRealStudioPhoto: true,
-    image: '/images/garments/kurti-patola-chaniya.png',
+    image: asset('images/garments/kurti-patola-chaniya.png'),
     title: {
       gu: 'પટોળા & ગોટા-પટ્ટી પેપ્લમ ચોલી સેટ',
       hi: 'पटोला और गोटा-पट्टी पेप्लम चोली सेट',
@@ -271,7 +273,7 @@ export const CREATIONS_GALLERY = [
     id: 'editorial-bridal-maroon',
     category: 'bridal',
     isRealStudioPhoto: false,
-    image: '/images/outfits/hero-maroon-bridal.jpg',
+    image: asset('images/outfits/hero-maroon-bridal.jpg'),
     title: {
       gu: 'બ્રાઈડલ મરૂન વેલ્વેટ લહેંગા',
       hi: 'ब्राइडल मरून वेलवेट लहंगा',
@@ -288,7 +290,7 @@ export const CREATIONS_GALLERY = [
     id: 'editorial-ivory-anarkali',
     category: 'gowns',
     isRealStudioPhoto: false,
-    image: '/images/outfits/hero-ivory-gown.jpg',
+    image: asset('images/outfits/hero-ivory-gown.jpg'),
     title: {
       gu: 'આઈવરી ગોલ્ડ કલીદાર ગાઉન',
       hi: 'आइवरी गोल्ड कलीदार गाउन',
