@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FBF5EF;
+    color: #33121B;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Gujarati', 'Noto Sans Devanagari', sans-serif;
+    overflow-x: clip;
+  }
+}
+
+/* Warm silk & cream architectural background */
+.bg-boutique-silk {
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 15%, rgba(255, 252, 248, 0.9) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 55% at 85% 25%, rgba(235, 209, 195, 0.55) 0%, transparent 65%),
+    radial-gradient(ellipse 90% 50% at 50% 85%, rgba(244, 228, 218, 0.75) 0%, transparent 70%),
+    #FBF5EF;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Shimmer highlight across 3D garments during transition */
+@keyframes silkSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateX(160%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+.animate-silk-sweep {
+  animation: silkSweep 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 4.2s ease-in-out infinite;
+}
+
+/* Hide scrollbars cleanly in horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
