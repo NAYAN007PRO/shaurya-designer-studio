@@ -4,6 +4,7 @@ import Hero3DScrollShowcase from './components/Hero3DScrollShowcase';
 import ServicesSection from './components/ServicesSection';
 import OurWorkCarousel from './components/OurWorkCarousel';
 import AboutAndVisitSection from './components/AboutAndVisitSection';
+import GoogleReviewsSection from './components/GoogleReviewsSection';
 import FooterSection from './components/FooterSection';
 import { UI_COPY } from './data/translations';
 
@@ -23,6 +24,7 @@ export default function App() {
         <ServicesSection lang={lang} copy={copy} />
         <OurWorkCarousel lang={lang} copy={copy} />
         <AboutAndVisitSection lang={lang} copy={copy} />
+        <GoogleReviewsSection lang={lang} copy={copy} />
       </main>
       <FooterSection lang={lang} copy={copy} />
     </div>

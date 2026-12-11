@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion, useScroll, useSpring, useMotionValueEvent, AnimatePresence } from 'framer-motion';
-import { ArrowRight, Eye, Sparkles, ArrowDown, Move3d } from 'lucide-react';
+import { ArrowRight, Eye, Sparkles, ArrowDown } from 'lucide-react';
 import Hero3DCanvas from './Hero3DCanvas';
 import { BotanicalCorner, WhatsAppIcon } from './Icons';
 import { OUTFITS_3D } from '../data/translations';
@@ -272,14 +272,8 @@ export default function Hero3DScrollShowcase({ lang, copy }) {
 
           {/* Right Column: Interactive 3D Scroll-Morphing Garment Stage */}
           <div className="lg:col-span-6 relative flex flex-col items-center justify-center">
-            {/* Top micro-badge explaining 3D scroll interaction */}
-            <div className="mb-1.5 sm:mb-2 inline-flex items-center gap-1.5 bg-white/80 backdrop-blur-sm border border-gold/40 rounded-full px-3 py-1 text-[10px] sm:text-[11px] font-semibold text-maroon shadow-sm">
-              <Move3d className="w-3.5 h-3.5 text-gold-dark" />
-              <span>{copy.hero.scrollBadge}</span>
-            </div>
-
             {/* 3D Perspective Stage scaled cleanly across phones, 768p laptops & desktops */}
-            <div className="relative h-[36vh] min-h-[245px] max-h-[340px] lg:h-[min(56vh,470px)] lg:max-h-none aspect-[3/3.7] flex items-center justify-center preserve-3d">
+            <div className="relative h-[38vh] min-h-[260px] max-h-[355px] lg:h-[min(58vh,485px)] lg:max-h-none aspect-[3/3.7] flex items-center justify-center preserve-3d">
               {/* Soft golden studio halo behind 3D portrait */}
               <div
                 className="pointer-events-none absolute inset-4 rounded-full blur-2xl opacity-55 transition-colors duration-700"

@@ -115,28 +115,28 @@ export default function Hero3DCanvas({ scrollProgressRef, pointerRef, activeInde
 
       // 2. Interlocking 3D Couture Filigree Rings behind garment showcase
       const ringGroup = new THREE.Group();
-      ringGroup.position.set(1.5, 0.15, -1.0);
+      ringGroup.position.set(1.75, 0.05, -1.6);
 
       const goldRingMat = new THREE.MeshStandardMaterial({
         color: 0xd4aa72,
         metalness: 0.78,
         roughness: 0.24,
         transparent: true,
-        opacity: 0.75,
+        opacity: 0.36,
       });
 
-      const outerRing = new THREE.Mesh(new THREE.TorusGeometry(2.35, 0.022, 16, 110), goldRingMat);
+      const outerRing = new THREE.Mesh(new THREE.TorusGeometry(1.82, 0.016, 16, 110), goldRingMat);
       const innerRing = new THREE.Mesh(
-        new THREE.TorusGeometry(1.92, 0.014, 16, 100),
+        new THREE.TorusGeometry(1.48, 0.011, 16, 100),
         new THREE.MeshStandardMaterial({
           color: 0x731a34,
           metalness: 0.5,
           roughness: 0.35,
           transparent: true,
-          opacity: 0.55,
+          opacity: 0.28,
         })
       );
-      innerRing.rotation.x = 0.45;
+      innerRing.rotation.x = 0.28;
       ringGroup.add(outerRing, innerRing);
       scene.add(ringGroup);
 
@@ -206,11 +206,11 @@ export default function Hero3DCanvas({ scrollProgressRef, pointerRef, activeInde
         }
         vPos.needsUpdate = true;
 
-        // Rotate couture rings responsively to scroll + pointer
-        ringGroup.rotation.y = scrollP * Math.PI * 2.2 + ptr.x * 0.35 + Math.sin(t * 0.4) * 0.12;
-        ringGroup.rotation.x = ptr.y * 0.25 + Math.cos(scrollP * Math.PI * 3) * 0.15;
-        outerRing.rotation.z = t * 0.12 + scrollP * 2.4;
-        innerRing.rotation.z = -t * 0.18 - scrollP * 3.1;
+        // Rotate couture rings softly without flipping edge-on across frame edges
+        ringGroup.rotation.y = Math.sin(scrollP * Math.PI * 2) * 0.38 + ptr.x * 0.24 + Math.sin(t * 0.4) * 0.08;
+        ringGroup.rotation.x = ptr.y * 0.2 + Math.cos(scrollP * Math.PI * 2) * 0.12;
+        outerRing.rotation.z = t * 0.12 + scrollP * 2.0;
+        innerRing.rotation.z = -t * 0.18 - scrollP * 2.6;
 
         // Position ring center on desktop right half vs centered on mobile
         const isNarrow = (container.clientWidth || 800) < 900;
