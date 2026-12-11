@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Phone, User, Mail, ChevronDown, ArrowRight, Instagram, Youtube, Facebook, MapPin, X, MessageCircle } from 'lucide-react';
-import { DressLogoIcon, WhatsAppIcon, BotanicalCorner, GrayfranceLogoIcon } from './Icons';
+import { DressLogoIcon, WhatsAppIcon, BotanicalCorner } from './Icons';
 import {
   STUDIO_PHONE_DISPLAY,
   GOOGLE_MAPS_SHARE_URL,
@@ -233,11 +233,14 @@ export default function FooterSection({ lang, copy }) {
 
           <div className="text-center space-y-1.5">
             <p className="font-medium">{copy.footer.rights}</p>
-            <div className="inline-flex items-center justify-center gap-1.5 text-[11px] text-ink-muted">
+            <div className="inline-flex items-center justify-center gap-2 text-[11px] text-ink-muted">
               <span>Developed by</span>
-              <span className="inline-flex items-center gap-1.5 font-semibold text-ink bg-white border border-blush px-2.5 py-0.5 rounded-full shadow-sm">
-                <GrayfranceLogoIcon className="w-4 h-4 shrink-0" />
-                <span>Grayfrance Technology</span>
+              <span className="inline-flex items-center bg-white/95 border border-blush px-2.5 py-1 rounded-full shadow-sm">
+                <img
+                  src={`${import.meta.env.BASE_URL}images/grayfence-logo.png`}
+                  alt="Grayfence Technologies"
+                  className="h-5 sm:h-6 w-auto object-contain"
+                />
               </span>
             </div>
           </div>
