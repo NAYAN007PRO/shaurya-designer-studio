@@ -339,9 +339,9 @@ export default function Hero3DScrollShowcase({ lang, copy }) {
                 );
               })}
 
-              {/* Script tagline matching UI mockup */}
-              <div className="pointer-events-none hidden sm:block absolute -right-8 lg:-right-12 top-[58%] z-30 -rotate-3">
-                <p className="font-script text-3xl lg:text-4xl text-maroon drop-shadow-[0_2px_10px_rgba(255,255,255,0.95)]">
+              {/* Editorial script signature cleanly framed at top-right corner */}
+              <div className="pointer-events-none hidden sm:block absolute -top-3.5 right-2 sm:-right-5 z-30 -rotate-2 bg-ivory/95 backdrop-blur-md border border-gold/45 px-4 py-1 rounded-full shadow-card">
+                <p className="font-script text-xl lg:text-2xl text-maroon leading-none whitespace-nowrap">
                   {copy.hero.scriptTag}
                 </p>
               </div>

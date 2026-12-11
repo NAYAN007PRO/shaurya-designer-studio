@@ -28,8 +28,8 @@ export default function FooterSection({ lang, copy }) {
       lang === 'gu'
         ? `નમસ્તે શૌર્ય ડિઝાઈનર સ્ટુડિયો!\nનામ: ${name.trim()}\nમોબાઈલ: ${phone.trim()}\nજરૂરિયાત: ${reqText}\nકૃપા કરીને સંપર્ક કરશો.`
         : lang === 'hi'
-        ? `नमस्ते शौर्य डिज़ाइनर स्टूडियो!\nनाम: ${name.trim()}\nमोबाइल: ${phone.trim()}\nआवश्यकता: ${reqText}\nकृपया संपर्क करें।`
-        : `Hello Shaurya Designer Studio!\nName: ${name.trim()}\nMobile: ${phone.trim()}\nRequirement: ${reqText}\nPlease reach out regarding my stitching inquiry.`;
+          ? `नमस्ते शौर्य डिज़ाइनर स्टूडियो!\nनाम: ${name.trim()}\nमोबाइल: ${phone.trim()}\nआवश्यकता: ${reqText}\nकृपया संपर्क करें।`
+          : `Hello Shaurya Designer Studio!\nName: ${name.trim()}\nMobile: ${phone.trim()}\nRequirement: ${reqText}\nPlease reach out regarding my stitching inquiry.`;
 
     setFormStatus(null);
     openWhatsApp(message);
@@ -41,8 +41,8 @@ export default function FooterSection({ lang, copy }) {
       (lang === 'gu'
         ? 'નમસ્તે શૌર્ય ડિઝાઈનર સ્ટુડિયો! મને બ્લાઉઝ / ડ્રેસ સ્ટિચિંગ વિશે વાત કરવી છે.'
         : lang === 'hi'
-        ? 'नमस्ते शौर्य डिज़ाइनर स्टूडियो! मुझे ब्लाउज / ड्रेस स्टिचिंग के बारे में बात करनी है।'
-        : 'Hi Shaurya Designer Studio! I would like to inquire about custom tailoring.');
+          ? 'नमस्ते शौर्य डिज़ाइनर स्टूडियो! मुझे ब्लाउज / ड्रेस स्टिचिंग के बारे में बात करनी है।'
+          : 'Hi Shaurya Designer Studio! I would like to inquire about custom tailoring.');
     openWhatsApp(msg);
   };
 
@@ -135,9 +135,8 @@ export default function FooterSection({ lang, copy }) {
                 <div>
                   {formStatus && (
                     <p
-                      className={`text-xs font-medium ${
-                        formStatus.type === 'error' ? 'text-amber-300' : 'text-emerald-300'
-                      }`}
+                      className={`text-xs font-medium ${formStatus.type === 'error' ? 'text-amber-300' : 'text-emerald-300'
+                        }`}
                     >
                       {formStatus.text}
                     </p>
@@ -233,13 +232,13 @@ export default function FooterSection({ lang, copy }) {
 
           <div className="text-center space-y-1.5">
             <p className="font-medium">{copy.footer.rights}</p>
-            <div className="inline-flex items-center justify-center gap-2 text-[11px] text-ink-muted">
+            <div className="inline-flex items-center justify-center gap-2 text-xs text-ink-muted">
               <span>Developed by</span>
-              <span className="inline-flex items-center bg-white/95 border border-blush px-2.5 py-1 rounded-full shadow-sm">
+              <span className="inline-flex items-center bg-white border border-blush px-3.5 py-1.5 rounded-full shadow-sm">
                 <img
                   src={`${import.meta.env.BASE_URL}images/grayfence-logo.png`}
                   alt="Grayfence Technologies"
-                  className="h-5 sm:h-6 w-auto object-contain"
+                  className="w-36 sm:w-44 h-auto object-contain"
                 />
               </span>
             </div>
