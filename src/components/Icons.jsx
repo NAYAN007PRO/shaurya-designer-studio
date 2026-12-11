@@ -124,3 +124,30 @@ export function BotanicalCorner({ className = '' }) {
     </svg>
   );
 }
+
+export function GrayfranceLogoIcon({ className = 'w-4 h-4' }) {
+  return (
+    <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
+      <defs>
+        <linearGradient id="gfGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#374151" />
+          <stop offset="100%" stopColor="#111827" />
+        </linearGradient>
+      </defs>
+      <path
+        d="M16 2L28 9V23L16 30L4 23V9L16 2Z"
+        fill="url(#gfGrad)"
+        stroke="#9CA3AF"
+        strokeWidth="1.2"
+      />
+      <path
+        d="M21 11.5H13.5C11.8 11.5 10.5 12.8 10.5 14.5V17.5C10.5 19.2 11.8 20.5 13.5 20.5H19V16H15.5"
+        stroke="#FFFFFF"
+        strokeWidth="2.1"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="21" cy="16" r="1.4" fill="#C79A6B" />
+    </svg>
+  );
+}

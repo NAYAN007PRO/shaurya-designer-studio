@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Phone, User, Mail, ChevronDown, ArrowRight, Instagram, Youtube, Facebook, MapPin, X, MessageCircle } from 'lucide-react';
-import { DressLogoIcon, WhatsAppIcon, BotanicalCorner } from './Icons';
+import { DressLogoIcon, WhatsAppIcon, BotanicalCorner, GrayfranceLogoIcon } from './Icons';
 import {
   STUDIO_PHONE_DISPLAY,
   GOOGLE_MAPS_SHARE_URL,
@@ -31,7 +31,7 @@ export default function FooterSection({ lang, copy }) {
         ? `नमस्ते शौर्य डिज़ाइनर स्टूडियो!\nनाम: ${name.trim()}\nमोबाइल: ${phone.trim()}\nआवश्यकता: ${reqText}\nकृपया संपर्क करें।`
         : `Hello Shaurya Designer Studio!\nName: ${name.trim()}\nMobile: ${phone.trim()}\nRequirement: ${reqText}\nPlease reach out regarding my stitching inquiry.`;
 
-    setFormStatus({ type: 'success', text: copy.footer.sentNotice });
+    setFormStatus(null);
     openWhatsApp(message);
   };
 
@@ -231,7 +231,16 @@ export default function FooterSection({ lang, copy }) {
             </a>
           </div>
 
-          <p className="text-center font-medium">{copy.footer.rights}</p>
+          <div className="text-center space-y-1.5">
+            <p className="font-medium">{copy.footer.rights}</p>
+            <div className="inline-flex items-center justify-center gap-1.5 text-[11px] text-ink-muted">
+              <span>Developed by</span>
+              <span className="inline-flex items-center gap-1.5 font-semibold text-ink bg-white border border-blush px-2.5 py-0.5 rounded-full shadow-sm">
+                <GrayfranceLogoIcon className="w-4 h-4 shrink-0" />
+                <span>Grayfrance Technology</span>
+              </span>
+            </div>
+          </div>
 
           <div className="flex items-center gap-2">
             <button
