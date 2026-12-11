@@ -3,6 +3,7 @@ import { Phone, User, Mail, ChevronDown, ArrowRight, Instagram, Youtube, Faceboo
 import { DressLogoIcon, WhatsAppIcon, BotanicalCorner } from './Icons';
 import {
   STUDIO_PHONE_DISPLAY,
+  STUDIO_SECONDARY_PHONE_DISPLAY,
   GOOGLE_MAPS_SHARE_URL,
   openWhatsApp,
 } from '../utils/whatsapp';
@@ -68,20 +69,31 @@ export default function FooterSection({ lang, copy }) {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column: Direct Phone & WhatsApp Availability */}
-          <div className="lg:col-span-3 space-y-2">
+          <div className="lg:col-span-3 space-y-2.5">
             <p className="text-sm font-medium text-gold-light/95">
               {copy.footer.contactTitle}
             </p>
-            <a
-              href="tel:+919898926883"
-              className="inline-flex items-center gap-2.5 text-xl sm:text-2xl font-bold tracking-tight text-white hover:text-gold-light transition"
-            >
-              <span className="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center">
-                <Phone className="w-4 h-4 text-gold-light" />
-              </span>
-              <span>{STUDIO_PHONE_DISPLAY}</span>
-            </a>
-            <p className="text-xs text-white/75 pl-11">{copy.footer.whatsappAvail}</p>
+            <div className="flex flex-col space-y-1.5">
+              <a
+                href="tel:+919898926883"
+                className="inline-flex items-center gap-2.5 text-lg sm:text-xl font-bold tracking-tight text-white hover:text-gold-light transition"
+              >
+                <span className="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center shrink-0">
+                  <Phone className="w-4 h-4 text-gold-light" />
+                </span>
+                <span>{STUDIO_PHONE_DISPLAY}</span>
+              </a>
+              <a
+                href="tel:+919898713883"
+                className="inline-flex items-center gap-2.5 text-lg sm:text-xl font-bold tracking-tight text-white hover:text-gold-light transition"
+              >
+                <span className="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center shrink-0">
+                  <Phone className="w-4 h-4 text-gold-light" />
+                </span>
+                <span>{STUDIO_SECONDARY_PHONE_DISPLAY}</span>
+              </a>
+            </div>
+            <p className="text-xs text-white/75 pl-10">{copy.footer.whatsappAvail}</p>
           </div>
 
           {/* Center Column: Quick Inquiry Form (Name, Phone, Requirement -> WhatsApp) */}
@@ -232,13 +244,13 @@ export default function FooterSection({ lang, copy }) {
 
           <div className="text-center space-y-1.5">
             <p className="font-medium">{copy.footer.rights}</p>
-            <div className="inline-flex items-center justify-center gap-2 text-xs text-ink-muted">
+            <div className="inline-flex items-center justify-center gap-1.5 text-[11px] text-ink-muted">
               <span>Developed by</span>
-              <span className="inline-flex items-center bg-white border border-blush px-3.5 py-1.5 rounded-full shadow-sm">
+              <span className="inline-flex items-center bg-white border border-blush px-2.5 py-1 rounded-full shadow-sm">
                 <img
                   src={`${import.meta.env.BASE_URL}images/grayfence-logo.png`}
                   alt="Grayfence Technologies"
-                  className="w-36 sm:w-44 h-auto object-contain"
+                  className="w-24 sm:w-28 h-auto object-contain"
                 />
               </span>
             </div>
@@ -273,7 +285,9 @@ export default function FooterSection({ lang, copy }) {
                 <MessageCircle className="w-4 h-4 text-emerald-300" />
                 <div>
                   <p className="text-xs font-bold leading-none">Shaurya Studio Support</p>
-                  <p className="text-[10px] text-white/75 mt-0.5">{STUDIO_PHONE_DISPLAY}</p>
+                  <p className="text-[10px] text-white/75 mt-0.5">
+                    {STUDIO_PHONE_DISPLAY} • {STUDIO_SECONDARY_PHONE_DISPLAY}
+                  </p>
                 </div>
               </div>
               <button
